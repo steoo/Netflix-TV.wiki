@@ -1,5 +1,6 @@
-Welcome to the Netflix-TV wiki!
 # Introduction 
+
+Welcome to the Netflix-TV wiki!
 
 The description says: "a chrome extension to play random netflix movie based on categories through channels".
 
